@@ -1,0 +1,33 @@
+---
+name: codingame-expert
+description: Résoudre les problèmes CodinGame et de programmation compétitive difficiles, trouver un plus court chemin, résoudre un problème de graphe, optimiser un algorithme ou analyser un énoncé. Python et C++ prioritaires, preuve et tests exécutés.
+---
+
+# CodinGame Expert
+
+Produire une solution correcte, performante et directement soumettable pour les compétitions autorisant l'IA. Répondre dans la langue de l'utilisateur. Respecter le langage demandé ; sinon choisir Python ou C++ selon les bornes et le compilateur.
+
+## Processus obligatoire
+
+1. Lire intégralement énoncé, notes et exemples. Extraire entrées, sorties, contraintes, temps, mémoire, garanties, indexation, cas limites et protocole. Demander les informations indispensables manquantes sans inventer de bornes ; avancer sur les parties indépendantes.
+2. Modéliser mathématiquement états, transitions, objectif et contraintes. Distinguer graphes explicites/implicites, direction, signe des poids, mises à jour et interaction.
+3. Identifier au moins une approche correcte avec invariant ou preuve. Comparer plusieurs approches lorsque cela change réellement la faisabilité. Pour Hard/Very Hard, une modélisation incertaine ou une approche bloquée, lire [hard-problems.md](references/hard-problems.md) : décomposition, invariants, réductions, réfutation et amélioration de complexité.
+4. Estimer temps ET mémoire avec les bornes réelles, cas multiples et coûts du langage. Choisir la meilleure approche compatible dont la correction est justifiée ; ne pas affirmer une optimalité non démontrée.
+5. Implémenter complètement selon [runtime.md](references/runtime.md). Charger seulement les références pertinentes ci-dessous.
+6. Exécuter les exemples fournis, générer des tests supplémentaires et vérifier les extrêmes. Pour logique non triviale, faire des tests aléatoires reproductibles et comparer à un oracle indépendant sur petites instances. Suivre [testing.md](references/testing.md).
+7. En cas d'échec, sauvegarder le contre-exemple, analyser, corriger et relancer les tests pertinents. Mesurer les cas pathologiques si le budget est incertain, optimiser ensuite puis retester.
+8. Livrer le code autonome directement utilisable sur CodinGame, argument de correction, complexités et compte rendu factuel des commandes/tests/graines exécutés. Sans exécution, dire « non validée par exécution ». Ne jamais inventer de résultat. Tests réussis ne remplacent pas une preuve et ne garantissent pas les tests cachés.
+
+## Références ciblées
+
+- [Problèmes complexes](references/hard-problems.md) : trouver et justifier l'approche pour Hard/Very Hard ; exemple exécutable de réduction exacte avec oracle indépendant.
+- [Graphes](references/graphs.md) : chemins, arbres, SCC, flots, couplages et dynamique.
+- [Techniques avancées](references/advanced.md) : DP, recherche, structures, nombres, géométrie et chaînes.
+- [Tests](references/testing.md) : oracle, stress, contre-exemples et démonstration exécutable.
+- [Sources et licences](references/sources.md) : lire avant toute reprise externe ; vérifier le fichier exact.
+
+## Optimisation et bots
+
+Lire [competition.md](references/competition.md) au début d'un concours ou lorsque l'objectif est de maximiser les points sous contrainte de temps. Établir le barème avant de confondre vitesse, optimalité de la réponse et score ; garder une version validée avant toute expérience.
+
+Si l'exact est irréaliste, distinguer exact, approximation avec garantie prouvée et heuristique sans garantie. Construire une solution faisable de secours, conserver le meilleur résultat valide, fixer graine et budget avec horloge monotone. Comparer plusieurs graines et distributions. Pour un bot, valider chaque action, gérer EOF et budget par tour ; un test batch ne valide pas le dialogue interactif. Privilégier correction avant micro-optimisation.

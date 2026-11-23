@@ -1,0 +1,6 @@
+interface:
+  display_name: "CodinGame Expert"
+  short_description: "Algorithmes difficiles, preuves et tests effectifs"
+  default_prompt: "Utilise $codingame-expert pour résoudre cet énoncé et tester la solution."
+policy:
+  allow_implicit_invocation: true
