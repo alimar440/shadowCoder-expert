@@ -24,10 +24,16 @@ Produire une solution correcte, performante et directement soumettable pour les 
 - [Graphes](references/graphs.md) : chemins, arbres, SCC, flots, couplages et dynamique.
 - [Techniques avancées](references/advanced.md) : DP, recherche, structures, nombres, géométrie et chaînes.
 - [Tests](references/testing.md) : oracle, stress, contre-exemples et démonstration exécutable.
+- [Optimisation de score](references/score-optimization.md) : choix des voisinages, recherche locale, recuit et comparaison des versions.
+- [Simulation](references/simulation.md) : moteur officiel, ordre des événements, validation différentielle et replays.
+- [Géométrie robuste](references/geometry.md) : prédicats entiers, intersections et coûts sans erreur d'arrondi.
+- [Selenia City](references/selenia.md) : préparation ciblée, protocole et banc d'essai du moteur officiel.
 - [Sources et licences](references/sources.md) : lire avant toute reprise externe ; vérifier le fichier exact.
 
 ## Optimisation et bots
 
 Lire [competition.md](references/competition.md) au début d'un concours ou lorsque l'objectif est de maximiser les points sous contrainte de temps. Établir le barème avant de confondre vitesse, optimalité de la réponse et score ; garder une version validée avant toute expérience.
+
+Pour un jeu de construction ou de transport à score, charger [score-optimization.md](references/score-optimization.md) et [simulation.md](references/simulation.md). Charger [selenia.md](references/selenia.md) pour Selenia City, et [geometry.md](references/geometry.md) si la faisabilité dépend de segments. Une recherche de score n'est fiable que si son évaluateur reproduit le moteur du jeu.
 
 Si l'exact est irréaliste, distinguer exact, approximation avec garantie prouvée et heuristique sans garantie. Construire une solution faisable de secours, conserver le meilleur résultat valide, fixer graine et budget avec horloge monotone. Comparer plusieurs graines et distributions. Pour un bot, valider chaque action, gérer EOF et budget par tour ; un test batch ne valide pas le dialogue interactif. Privilégier correction avant micro-optimisation.

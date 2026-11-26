@@ -49,6 +49,7 @@ Depuis la racine du dépôt :
 ```sh
 python -B skills/codingame-expert/scripts/demo_hard.py --cases 1000 --seed 1729
 python -B skills/codingame-expert/scripts/demo.py --cases 1000 --seed 1729
+python -B skills/codingame-expert/scripts/geometry_checks.py --self-test
 ```
 
 La première démonstration résout un choix pondéré sous conflits bipartis par réduction à une coupe minimum, reconstruit une solution et la compare à un oracle exhaustif. La seconde compare Dijkstra à Bellman-Ford en Python et C++ ; elle compile le C++ avec `g++` s'il est disponible et annonce explicitement son absence sinon.
@@ -59,6 +60,7 @@ Le runner `scripts/stress.py` permet de comparer un candidat, un oracle et un g�
 
 - Un seul skill, autonome : `skills/codingame-expert/`.
 - Guides ciblés : graphes, techniques avancées, problèmes difficiles, concours, exécution et vérification.
+- Modules de score, simulation fidèle et géométrie robuste ; banc Selenia City dans `skills/codingame-expert/assets/selenia/`. Avec Git, JDK 17+ et Maven, lancer `python bench.py --prepare` depuis ce dossier. Le moteur officiel est téléchargé séparément, fixé à un commit et exclu de ce dépôt.
 - Aucun compte, secret, configuration personnelle, compilateur ou dépendance de la machine d'origine n'est inclus.
 - Les skills tiers `property-based-testing` et `python-performance-optimization` sont facultatifs et ne sont pas redistribués ici.
 - Les exemples réussis ne garantissent pas la résolution de tout problème difficile ni les tests cachés. Une heuristique n'est jamais présentée comme une solution exacte.

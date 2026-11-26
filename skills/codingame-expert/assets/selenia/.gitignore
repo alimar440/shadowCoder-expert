@@ -1,0 +1,6 @@
+/upstream/
+/cache/
+/reports/
+/*-result.json
+__pycache__/
+*.pyc
