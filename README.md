@@ -4,6 +4,8 @@ Skill pour Codex : résolution de problèmes CodinGame et de programmation comp�
 
 Il guide la modélisation, le choix d'algorithme, la preuve de correction, l'analyse de complexité, l'implémentation et les tests effectivement exécutés. Le module Hard / Very Hard traite les invariants, réductions, états DP, élagages exacts et contre-exemples.
 
+Le [guide Bot Programming](skills/codingame-expert/references/bot-programming.md) relie les règles d'un jeu multijoueur au choix de stratégie, au diagnostic d'une défaite et à la comparaison de variantes en match.
+
 ## Installation en ligne de commande
 
 Prérequis : Node.js et npm, avec `npx` accessible.

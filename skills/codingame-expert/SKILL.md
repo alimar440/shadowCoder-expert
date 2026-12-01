@@ -1,6 +1,6 @@
 ---
 name: codingame-expert
-description: Résoudre les problèmes CodinGame et de programmation compétitive difficiles, trouver un plus court chemin, résoudre un problème de graphe, optimiser un algorithme ou analyser un énoncé. Python et C++ prioritaires, preuve et tests exécutés.
+description: Résoudre les problèmes CodinGame et de programmation compétitive difficiles, analyser un énoncé, optimiser un score ou développer un bot multijoueur. Python et C++ prioritaires, tests exécutés et comparaisons appariées.
 ---
 
 # CodinGame Expert
@@ -26,6 +26,7 @@ Produire une solution correcte, performante et directement soumettable pour les 
 - [Tests](references/testing.md) : oracle, stress, contre-exemples et démonstration exécutable.
 - [Optimisation de score](references/score-optimization.md) : choix des voisinages, recherche locale, recuit et comparaison des versions.
 - [Simulation](references/simulation.md) : moteur officiel, ordre des événements, validation différentielle et replays.
+- [Bot Programming](references/bot-programming.md) : choisir une stratégie multijoueur, reproduire les défaites et valider une variante avant soumission.
 - [Géométrie robuste](references/geometry.md) : prédicats entiers, intersections et coûts sans erreur d'arrondi.
 - [Selenia City](references/selenia.md) : préparation ciblée, protocole et banc d'essai du moteur officiel.
 - [Sources et licences](references/sources.md) : lire avant toute reprise externe ; vérifier le fichier exact.
@@ -33,6 +34,8 @@ Produire une solution correcte, performante et directement soumettable pour les 
 ## Optimisation et bots
 
 Lire [competition.md](references/competition.md) au début d'un concours ou lorsque l'objectif est de maximiser les points sous contrainte de temps. Établir le barème avant de confondre vitesse, optimalité de la réponse et score ; garder une version validée avant toute expérience.
+
+Pour un bot affrontant d'autres joueurs ou une autre politique, charger [bot-programming.md](references/bot-programming.md). Si une compétence spécialisée manque et peut débloquer la résolution ou améliorer une décision mesurable, chercher une référence officielle ou un skill pertinent. Vérifier sa provenance, sa licence et ses scripts avant installation, puis valider son apport sur les mêmes cas que la référence.
 
 Pour un jeu de construction ou de transport à score, charger [score-optimization.md](references/score-optimization.md) et [simulation.md](references/simulation.md). Charger [selenia.md](references/selenia.md) pour Selenia City, et [geometry.md](references/geometry.md) si la faisabilité dépend de segments. Une recherche de score n'est fiable que si son évaluateur reproduit le moteur du jeu.
 
